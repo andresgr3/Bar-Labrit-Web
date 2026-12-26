@@ -1,0 +1,56 @@
+---
+import contacto from "../data/contacto.json";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const actual = Astro.url.pathname.replace(/\/$/, "") || "/";
+const paginas = [
+  { href: "/", texto: "Inicio" },
+  { href: "/carta", texto: "Carta" },
+  { href: "/el-bar", texto: "El bar" },
+];
+const telefonoVisible = contacto.telefono.replace(/(\d{3})(?=\d)/g, "$1 ");
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>{title} | {contacto.nombre}</title>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Principal">
+        <ul>
+          {paginas.map(({ href, texto }) => (
+            <li>
+              <a href={href} aria-current={href === actual ? "page" : undefined}>{texto}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>{contacto.nombre}</p>
+      <address>
+        <p>{contacto.direccion ?? "Dirección: PENDIENTE"}, {contacto.localidad}</p>
+        <p><a href={`tel:${contacto.telefono}`}>{telefonoVisible}</a></p>
+        <p><a href={contacto.facebook}>Facebook</a></p>
+      </address>
+      <ul>
+        <li><a href="/aviso-legal">Aviso legal</a></li>
+        <li><a href="/privacidad">Política de privacidad</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>
