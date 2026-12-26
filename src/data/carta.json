@@ -5,78 +5,77 @@
       "nombre": "Cafés",
       "nota": null,
       "platos": [
-        {"nombre": "Café solo", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": null, "especialidad": false},
-        {"nombre": "Café cortado", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": null, "especialidad": false},
-        {"nombre": "Café con leche", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": null, "especialidad": false}
+        {"nombre": "Café solo", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Café cortado", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": ["lacteos"], "trazas": [], "especialidad": false},
+        {"nombre": "Café con leche", "descripcion": null, "formato": null, "precio": 1.3, "alergenos": ["lacteos"], "trazas": [], "especialidad": false}
       ]
     },
     {
       "nombre": "Infusiones",
       "nota": null,
       "platos": [
-        {"nombre": "Poleo menta", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": null, "especialidad": false},
-        {"nombre": "Manzanilla", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": null, "especialidad": false},
-        {"nombre": "Tila", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": null, "especialidad": false},
-        {"nombre": "Té rojo", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": null, "especialidad": false},
-        {"nombre": "Té verde", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": null, "especialidad": false}
+        {"nombre": "Poleo menta", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Manzanilla", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Tila", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Té rojo", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Té verde", "descripcion": null, "formato": null, "precio": 1.2, "alergenos": [], "trazas": [], "especialidad": false}
       ]
     },
     {
       "nombre": "Infusiones especiales",
       "nota": null,
       "platos": [
-        {"nombre": "Infusión de regaliz", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": null, "especialidad": false},
-        {"nombre": "Infusión de frutos rojos", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": null, "especialidad": false},
-        {"nombre": "Infusión rooibos", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": null, "especialidad": false}
+        {"nombre": "Infusión de regaliz", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Infusión de frutos rojos", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Infusión rooibos", "descripcion": null, "formato": null, "precio": 1.4, "alergenos": [], "trazas": [], "especialidad": false}
       ]
     },
     {
       "nombre": "Refrescos",
       "nota": null,
       "platos": [
-        {"nombre": "Coca-Cola", "descripcion": null, "formato": null, "precio": 2, "alergenos": null, "especialidad": false},
-        {"nombre": "Kas naranja o limón", "descripcion": null, "formato": null, "precio": 2, "alergenos": null, "especialidad": false},
-        {"nombre": "Nestea", "descripcion": null, "formato": null, "precio": 2, "alergenos": null, "especialidad": false},
-        {"nombre": "Aquarius naranja o limón", "descripcion": null, "formato": null, "precio": 2, "alergenos": null, "especialidad": false},
-        {"nombre": "Bisolan", "descripcion": null, "formato": null, "precio": 2, "alergenos": null, "especialidad": false}
+        {"nombre": "Coca-Cola", "descripcion": null, "formato": null, "precio": 2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Kas naranja o limón", "descripcion": null, "formato": null, "precio": 2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Nestea", "descripcion": null, "formato": null, "precio": 2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Aquarius naranja o limón", "descripcion": null, "formato": null, "precio": 2, "alergenos": [], "trazas": [], "especialidad": false},
+        {"nombre": "Bisolan", "descripcion": null, "formato": null, "precio": 2, "alergenos": [], "trazas": [], "especialidad": false}
       ]
     },
     {
       "nombre": "Bocadillos y pinchos",
       "nota": null,
       "platos": [
-        {"nombre": "Pincho Labrit", "descripcion": null, "formato": null, "precio": null, "alergenos": null, "especialidad": true},
-        {"nombre": "Bocadillo de tortilla", "descripcion": null, "formato": null, "precio": 6, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo de panceta con pimiento", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo de lomo", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo vegetal", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo de queso de cabra", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo de pechuga, pimiento y mayonesa", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bocadillo de revuelto de setas y gambas", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "especialidad": false}
+        {"nombre": "Pincho Labrit", "descripcion": "Pechuga, huevo, queso, tomate y panceta", "formato": null, "precio": null, "alergenos": ["gluten", "huevos", "lacteos"], "trazas": [], "especialidad": true},
+        {"nombre": "Bocadillo de tortilla", "descripcion": null, "formato": null, "precio": 6, "alergenos": ["gluten", "huevos"], "trazas": [], "especialidad": false},
+        {"nombre": "Bocadillo de panceta con pimiento", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": ["gluten"], "trazas": [], "especialidad": false},
+        {"nombre": "Bocadillo de lomo", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": ["gluten"], "trazas": [], "especialidad": false},
+        {"nombre": "Bocadillo vegetal", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Bocadillo de queso de cabra", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": ["gluten", "lacteos"], "trazas": [], "especialidad": false},
+        {"nombre": "Bocadillo de pechuga, pimiento y mayonesa", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Bocadillo de revuelto de setas y gambas", "descripcion": null, "formato": null, "precio": 6.5, "alergenos": ["gluten", "crustaceos"], "trazas": [], "especialidad": false}
       ]
     },
     {
       "nombre": "Fritos",
       "nota": "Sábados y domingos",
       "platos": [
-        {"nombre": "Gambón", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": null, "especialidad": true},
-        {"nombre": "Croquetas", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Tigres", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Bolas de carne", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Piruletas", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": null, "especialidad": false},
-        {"nombre": "Torpedos de langostino", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": null, "especialidad": false},
-        {"nombre": "Cuadraditos", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": null, "especialidad": false},
-        {"nombre": "Rabas", "descripcion": null, "formato": "Ración", "precio": 7, "alergenos": null, "especialidad": false},
-        {"nombre": "Anillas", "descripcion": null, "formato": "Ración", "precio": 7, "alergenos": null, "especialidad": false}
+        {"nombre": "Gambón", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": ["gluten", "crustaceos", "sulfitos"], "trazas": ["huevos", "pescado", "soja", "lacteos", "apio", "moluscos"], "especialidad": true},
+        {"nombre": "Croquetas de jamón", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": ["gluten", "lacteos"], "trazas": ["crustaceos", "huevos", "pescado", "soja", "apio", "sulfitos", "moluscos"], "especialidad": false},
+        {"nombre": "Croquetas de boletus", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Tigres", "descripcion": null, "formato": "Unidad", "precio": 1.5, "alergenos": ["gluten", "crustaceos", "huevos", "pescado", "lacteos", "apio", "moluscos"], "trazas": ["soja", "sulfitos"], "especialidad": false},
+        {"nombre": "Piruletas", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Torpedos de langostino", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Cuadraditos", "descripcion": null, "formato": "Unidad", "precio": 1, "alergenos": ["gluten", "soja", "lacteos"], "trazas": ["crustaceos", "huevos", "pescado", "apio", "sulfitos", "moluscos"], "especialidad": false},
+        {"nombre": "Rabas", "descripcion": null, "formato": "Ración", "precio": 7, "alergenos": ["gluten", "moluscos"], "trazas": ["crustaceos", "huevos", "pescado", "soja", "lacteos", "apio", "mostaza", "sulfitos"], "especialidad": false}
       ]
     },
     {
       "nombre": "Hamburguesas",
       "nota": "Viernes y sábados",
       "platos": [
-        {"nombre": "Hamburguesa clásica", "descripcion": "Ternera, lechuga, tomate, cebolla y pepinillo", "formato": null, "precio": 8.5, "alergenos": null, "especialidad": false},
-        {"nombre": "Hamburguesa chuletón de ternera", "descripcion": "Ternera, lechuga, cebolla caramelizada, queso y panceta", "formato": null, "precio": 10, "alergenos": null, "especialidad": false},
-        {"nombre": "Hamburguesa barbacoa", "descripcion": "Ternera, cebolla caramelizada, panceta y salsa barbacoa", "formato": null, "precio": 9, "alergenos": null, "especialidad": false}
+        {"nombre": "Hamburguesa clásica", "descripcion": "Ternera, lechuga, tomate, cebolla y pepinillo", "formato": null, "precio": 8.5, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Hamburguesa chuletón de ternera", "descripcion": "Ternera, lechuga, cebolla caramelizada, queso y panceta", "formato": null, "precio": 10, "alergenos": null, "trazas": null, "especialidad": false},
+        {"nombre": "Hamburguesa barbacoa", "descripcion": "Ternera, cebolla caramelizada, panceta y salsa barbacoa", "formato": null, "precio": 9, "alergenos": null, "trazas": null, "especialidad": false}
       ]
     }
   ]

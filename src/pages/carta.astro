@@ -5,12 +5,9 @@ import alergenos from "../data/alergenos.json";
 
 const euros = new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR" });
 const textoPrecio = (precio: number | null) => (precio === null ? "Precio: PENDIENTE" : euros.format(precio));
+const nombres = (claves: string[]) => claves.map((clave) => alergenos[clave as keyof typeof alergenos]).join(", ");
 const textoAlergenos = (claves: string[] | null) =>
-  claves === null
-    ? "Alérgenos: PENDIENTE. Consulta al personal"
-    : claves.length === 0
-      ? "Sin alérgenos"
-      : `Alérgenos: ${claves.map((clave) => alergenos[clave as keyof typeof alergenos]).join(", ")}`;
+  claves === null ? "Alérgenos: PENDIENTE. Consulta al personal" : claves.length === 0 ? "Sin alérgenos" : `Alérgenos: ${nombres(claves)}`;
 ---
 
 <Base title="Carta" description="Carta del Bar Cafetería Labrit en Sangüesa: cafés, bocadillos, pinchos, fritos y hamburguesas con precios y alérgenos.">
@@ -29,6 +26,7 @@ const textoAlergenos = (claves: string[] | null) =>
             {plato.descripcion && <p>{plato.descripcion}</p>}
             <p>{textoPrecio(plato.precio)}</p>
             <p>{textoAlergenos(plato.alergenos)}</p>
+            {plato.trazas?.length > 0 && <p>Puede contener: {nombres(plato.trazas)}</p>}
           </li>
         ))}
       </ul>
