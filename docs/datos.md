@@ -43,6 +43,7 @@ Cada categoría tiene `nombre`, `nota` (por ejemplo `"Viernes y sábados"`, o `n
 | `formato` | `"Unidad"`, `"Ración"` o `null` |
 | `precio` | `1.5` (con punto; la web lo muestra como 1,50 €) o `null` |
 | `alergenos` | `["gluten", "huevos"]`, `[]` si no tiene ninguno, o `null` si está pendiente |
+| `trazas` | `["crustaceos"]` si puede contener trazas, `[]` si no, o `null` si está pendiente |
 | `especialidad` | `true` para mostrarlo en el inicio |
 
 Los alérgenos se escriben con las claves de `alergenos.json`: `gluten`, `crustaceos`, `huevos`, `pescado`, `cacahuetes`, `soja`, `lacteos`, `frutos-cascara`, `apio`, `mostaza`, `sesamo`, `sulfitos`, `altramuces` y `moluscos`.
