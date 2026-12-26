@@ -317,3 +317,7 @@ main > section {
     aspect-ratio: 21 / 8;
   }
 }
+
+.texto + .texto {
+  margin-top: 1rem;
+}
