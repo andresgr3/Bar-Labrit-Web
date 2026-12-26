@@ -11,8 +11,7 @@ const textoAlergenos = (claves: string[] | null) =>
 ---
 
 <Base title="Carta" description="Carta del Bar Cafetería Labrit en Sangüesa: cafés, bocadillos, pinchos, fritos y hamburguesas con precios y alérgenos.">
-  <h1>Carta</h1>
-  {!carta.confirmada && <p class="aviso">Precios pendientes de confirmar.</p>}
+  <h1 class="solo-lectores">Carta</h1>
 
   {carta.categorias.map((categoria) => (
     <section>
