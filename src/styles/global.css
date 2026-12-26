@@ -18,9 +18,10 @@
 
 body {
   margin: 0;
-  background: var(--loza);
+  background: var(--loza) url("/img/textura-pared.webp");
   color: var(--espresso);
   font: 400 1.0625rem/1.6 var(--fuente-texto);
+  overflow-x: clip;
 }
 
 img {
@@ -80,7 +81,7 @@ main > section {
 .cabecera {
   background: var(--espresso);
   color: var(--loza);
-  border-bottom: 3px solid var(--laton);
+  border-bottom: 1px solid var(--madera);
 }
 
 .cabecera-interior {
@@ -138,8 +139,15 @@ main > section {
   gap: 1.25rem;
 }
 
+.portada {
+  margin: -2.5rem calc(50% - 50vw) 0;
+  padding: 3rem max(1.25rem, calc(50vw - var(--ancho) / 2 + 1.25rem)) 2.5rem;
+  background: var(--espresso);
+  color: var(--loza);
+}
+
 .nombre {
-  font-size: clamp(4rem, 22vw, 7.5rem);
+  font-size: clamp(4.5rem, 24vw, 9rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 0.9;
@@ -148,24 +156,38 @@ main > section {
 .nombre small {
   display: block;
   font-family: var(--fuente-texto);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   font-weight: 500;
   letter-spacing: 0.02em;
-  color: var(--madera);
+  color: var(--laton);
   margin-bottom: 0.75rem;
 }
 
 .lugar {
-  margin-top: 0.75rem;
-  color: var(--suave);
+  margin-top: 1rem;
+  color: var(--zinc);
 }
 
 #estado:not([hidden]) {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   margin-top: 1.25rem;
-  padding: 0.25rem 0.75rem;
+  padding: 0.25rem 0.875rem;
   border: 1px solid var(--laton);
   font-weight: 600;
+}
+
+#estado::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--zinc);
+}
+
+#estado[data-abierto="true"]::before {
+  background: #6fbf73;
 }
 
 .acciones {
@@ -178,22 +200,24 @@ main > section {
 .boton {
   flex: 1 1 10rem;
   padding: 0.875rem 1.25rem;
-  border: 2px solid var(--espresso);
+  border: 2px solid var(--laton);
   font-weight: 600;
   text-align: center;
   text-decoration: none;
 }
 
 .boton-principal {
-  background: var(--espresso);
-  color: var(--loza);
+  background: var(--laton);
+  color: var(--espresso);
 }
 
 .foto-portada {
-  width: 100%;
-  aspect-ratio: 4 / 5;
+  width: 100vw;
+  max-width: none;
+  margin-inline: calc(50% - 50vw);
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  margin-top: 2rem;
+  border-bottom: 3px solid var(--laton);
 }
 
 .linea {
@@ -290,6 +314,6 @@ main > section {
 
 @media (min-width: 40rem) {
   .foto-portada {
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 21 / 8;
   }
 }

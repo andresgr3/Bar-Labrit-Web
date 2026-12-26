@@ -21,6 +21,7 @@ const especialidades = carta.categorias.flatMap((c) => c.platos).filter((p) => p
 ---
 
 <Base title="Inicio" description="Bar Cafetería Labrit en Sangüesa (Navarra): horario, cómo llegar y carta.">
+  <div class="portada">
   <h1 class="nombre"><small>Bar Cafetería</small> Labrit</h1>
   <p class="lugar">{contacto.localidad}</p>
   <p id="estado" hidden></p>
@@ -28,12 +29,13 @@ const especialidades = carta.categorias.flatMap((c) => c.platos).filter((p) => p
     <a class="boton boton-principal" href={`tel:${contacto.telefono}`}>Llamar</a>
     <a class="boton" href={comoLlegar}>Cómo llegar</a>
   </p>
+  </div>
   <img
     class="foto-portada"
-    src="/img/bar/cafetera-y-tazas.webp"
-    alt="Cafetera de la barra con tazas blancas y el letrero «Coffee»"
-    width="900"
-    height="1600"
+    src="/img/bar/plantas-y-cartel-mas-cafecito.webp"
+    alt="Estante de madera con plantas y el cartel «Más cafecito» en la barra"
+    width="1600"
+    height="900"
   />
 
   <section aria-labelledby="especialidades">
@@ -81,6 +83,7 @@ const especialidades = carta.categorias.flatMap((c) => c.platos).filter((p) => p
   const estado = document.getElementById("estado")!;
   if (abierto !== null) {
     estado.textContent = abierto ? "Abierto ahora" : "Cerrado ahora";
+    estado.dataset.abierto = String(abierto);
     estado.hidden = false;
   }
 </script>
