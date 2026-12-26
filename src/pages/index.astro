@@ -45,6 +45,23 @@ const textoHorario = (tramos: string[][] | null) =>
       ))}
     </dl>
   </section>
+
+  <section aria-labelledby="ubicacion">
+    <h2 id="ubicacion">Dónde estamos</h2>
+    <p>{contacto.direccion}, {contacto.localidad}</p>
+    <figure>
+      <a href={comoLlegar}>
+        <img
+          src="/img/mapa-bar-labrit.webp"
+          alt={`Mapa con la ubicación de ${contacto.nombre} en ${contacto.direccion}, ${contacto.localidad}`}
+          width="960"
+          height="600"
+          loading="lazy"
+        />
+      </a>
+      <figcaption>© <a href="https://www.openstreetmap.org/copyright">Colaboradores de OpenStreetMap</a></figcaption>
+    </figure>
+  </section>
 </Base>
 
 <script>
