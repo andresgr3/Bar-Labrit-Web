@@ -1,7 +1,47 @@
 ---
 import Base from "../layouts/Base.astro";
+import contacto from "../data/contacto.json";
+import horario from "../data/horario.json";
+
+const dias: Record<string, string> = {
+  lunes: "Lunes",
+  martes: "Martes",
+  miercoles: "Miércoles",
+  jueves: "Jueves",
+  viernes: "Viernes",
+  sabado: "Sábado",
+  domingo: "Domingo",
+};
+const destino = [contacto.nombre, contacto.direccion, contacto.localidad].filter(Boolean).join(", ");
+const comoLlegar = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destino)}`;
+const textoHorario = (tramos: string[][] | null) =>
+  tramos === null ? "PENDIENTE" : tramos.length === 0 ? "Cerrado" : tramos.map((t) => t.join("–")).join(", ");
 ---
 
 <Base title="Inicio" description="Bar Cafetería Labrit en Sangüesa (Navarra): horario, cómo llegar y carta.">
-  <h1>Bar Cafetería Labrit</h1>
+  <h1>{contacto.nombre}</h1>
+  <p>
+    <a href={`tel:${contacto.telefono}`}>Llamar</a>
+    <a href={comoLlegar}>Cómo llegar</a>
+  </p>
+
+  <section aria-labelledby="especialidades">
+    <h2 id="especialidades">Especialidades</h2>
+    <ul>
+      <li>Frito de gambón</li>
+      <li>Pincho Labrit</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="horario">
+    <h2 id="horario">Horario</h2>
+    <dl>
+      {Object.entries(horario).map(([dia, tramos]) => (
+        <>
+          <dt>{dias[dia]}</dt>
+          <dd>{textoHorario(tramos)}</dd>
+        </>
+      ))}
+    </dl>
+  </section>
 </Base>
