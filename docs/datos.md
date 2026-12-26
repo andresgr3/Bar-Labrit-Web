@@ -28,3 +28,21 @@ Cada día tiene uno de estos valores:
 - Horas en formato 24 h, siempre con dos cifras (`"07:00"`, no `"7:00"`).
 - Si se cierra después de medianoche, la hora de cierre es menor que la de apertura: `[["18:00", "01:00"]]`.
 - Los días van sin tilde: `miercoles`, `sabado`.
+
+## carta.json
+
+- `confirmada`: `false` mientras la carta no esté revisada por el bar.
+- `categorias`: lista de categorías, en el orden en que se muestran.
+
+Cada categoría tiene `nombre`, `nota` (por ejemplo `"Viernes y sábados"`, o `null`) y `platos`.
+
+| Campo del plato | Ejemplo |
+| --- | --- |
+| `nombre` | `"Croquetas"` |
+| `descripcion` | `"Ternera, lechuga y tomate"` o `null` |
+| `formato` | `"Unidad"`, `"Ración"` o `null` |
+| `precio` | `1.5` (con punto; la web lo muestra como 1,50 €) o `null` |
+| `alergenos` | `["gluten", "huevos"]`, `[]` si no tiene ninguno, o `null` si está pendiente |
+| `especialidad` | `true` para mostrarlo en el inicio |
+
+Los alérgenos se escriben con las claves de `alergenos.json`: `gluten`, `crustaceos`, `huevos`, `pescado`, `cacahuetes`, `soja`, `lacteos`, `frutos-cascara`, `apio`, `mostaza`, `sesamo`, `sulfitos`, `altramuces` y `moluscos`.
