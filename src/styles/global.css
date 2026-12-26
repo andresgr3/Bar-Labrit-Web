@@ -1,0 +1,295 @@
+:root {
+  --espresso: #2b1e17;
+  --madera: #8a5530;
+  --laton: #b08a3e;
+  --loza: #fcfbf8;
+  --zinc: #e4e2dd;
+  --suave: #6b5d54;
+  --fuente-titulos: "Bodoni Moda Variable", Didot, "Times New Roman", serif;
+  --fuente-texto: "Figtree Variable", system-ui, sans-serif;
+  --ancho: 44rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--loza);
+  color: var(--espresso);
+  font: 400 1.0625rem/1.6 var(--fuente-texto);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--laton);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.875rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.1875rem;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+main > section {
+  margin-top: 3.5rem;
+}
+
+.cabecera {
+  background: var(--espresso);
+  color: var(--loza);
+  border-bottom: 3px solid var(--laton);
+}
+
+.cabecera-interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+.marca {
+  font-family: var(--fuente-titulos);
+  font-size: 1.625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cabecera ul {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.cabecera nav a {
+  text-decoration: none;
+  padding-block: 0.25rem;
+}
+
+.cabecera nav a[aria-current="page"] {
+  border-bottom: 2px solid var(--laton);
+}
+
+.pie {
+  background: var(--espresso);
+  color: var(--zinc);
+  font-size: 0.9375rem;
+}
+
+.pie-interior {
+  display: grid;
+  gap: 1rem;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.pie address {
+  font-style: normal;
+}
+
+.pie ul {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nombre {
+  font-size: clamp(4rem, 22vw, 7.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+}
+
+.nombre small {
+  display: block;
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--madera);
+  margin-bottom: 0.75rem;
+}
+
+.lugar {
+  margin-top: 0.75rem;
+  color: var(--suave);
+}
+
+#estado:not([hidden]) {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--laton);
+  font-weight: 600;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.boton {
+  flex: 1 1 10rem;
+  padding: 0.875rem 1.25rem;
+  border: 2px solid var(--espresso);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.boton-principal {
+  background: var(--espresso);
+  color: var(--loza);
+}
+
+.foto-portada {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin-top: 2rem;
+}
+
+.linea {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.linea > :first-child {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.linea > :first-child::after {
+  content: "";
+  flex: 1;
+  min-width: 1.5rem;
+  border-bottom: 2px dotted var(--laton);
+}
+
+.linea dd {
+  margin: 0;
+  text-align: right;
+}
+
+.horario {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.especialidades {
+  display: grid;
+  gap: 0.25rem;
+  font-family: var(--fuente-titulos);
+  font-size: 1.5rem;
+}
+
+.mapa {
+  margin: 1.25rem 0 0;
+}
+
+.mapa figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--suave);
+}
+
+.aviso {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--zinc);
+}
+
+.categoria-nota {
+  margin: -0.5rem 0 1rem;
+  color: var(--madera);
+  font-weight: 600;
+}
+
+.platos {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.plato-detalle {
+  margin-top: 0.25rem;
+  font-size: 0.9375rem;
+  color: var(--suave);
+}
+
+.precio {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.galeria img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.texto {
+  max-width: 36rem;
+}
+
+@media (min-width: 40rem) {
+  .foto-portada {
+    aspect-ratio: 3 / 2;
+  }
+}

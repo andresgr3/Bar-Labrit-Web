@@ -21,28 +21,36 @@ const especialidades = carta.categorias.flatMap((c) => c.platos).filter((p) => p
 ---
 
 <Base title="Inicio" description="Bar Cafetería Labrit en Sangüesa (Navarra): horario, cómo llegar y carta.">
-  <h1>{contacto.nombre}</h1>
+  <h1 class="nombre"><small>Bar Cafetería</small> Labrit</h1>
+  <p class="lugar">{contacto.localidad}</p>
   <p id="estado" hidden></p>
-  <p>
-    <a href={`tel:${contacto.telefono}`}>Llamar</a>
-    <a href={comoLlegar}>Cómo llegar</a>
+  <p class="acciones">
+    <a class="boton boton-principal" href={`tel:${contacto.telefono}`}>Llamar</a>
+    <a class="boton" href={comoLlegar}>Cómo llegar</a>
   </p>
+  <img
+    class="foto-portada"
+    src="/img/bar/cafetera-y-tazas.webp"
+    alt="Cafetera de la barra con tazas blancas y el letrero «Coffee»"
+    width="900"
+    height="1600"
+  />
 
   <section aria-labelledby="especialidades">
     <h2 id="especialidades">Especialidades</h2>
-    <ul>
+    <ul class="especialidades">
       {especialidades.map((p) => <li>{p.nombre}</li>)}
     </ul>
   </section>
 
   <section aria-labelledby="horario">
     <h2 id="horario">Horario</h2>
-    <dl>
+    <dl class="horario">
       {Object.entries(horario).map(([dia, tramos]) => (
-        <>
+        <div class="linea">
           <dt>{dias[dia]}</dt>
           <dd>{textoHorario(tramos)}</dd>
-        </>
+        </div>
       ))}
     </dl>
   </section>
@@ -50,7 +58,7 @@ const especialidades = carta.categorias.flatMap((c) => c.platos).filter((p) => p
   <section aria-labelledby="ubicacion">
     <h2 id="ubicacion">Dónde estamos</h2>
     <p>{contacto.direccion}, {contacto.localidad}</p>
-    <figure>
+    <figure class="mapa">
       <a href={comoLlegar}>
         <img
           src="/img/mapa-bar-labrit.webp"
