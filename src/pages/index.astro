@@ -20,6 +20,7 @@ const textoHorario = (tramos: string[][] | null) =>
 
 <Base title="Inicio" description="Bar Cafetería Labrit en Sangüesa (Navarra): horario, cómo llegar y carta.">
   <h1>{contacto.nombre}</h1>
+  <p id="estado" hidden></p>
   <p>
     <a href={`tel:${contacto.telefono}`}>Llamar</a>
     <a href={comoLlegar}>Cómo llegar</a>
@@ -45,3 +46,15 @@ const textoHorario = (tramos: string[][] | null) =>
     </dl>
   </section>
 </Base>
+
+<script>
+  import horario from "../data/horario.json";
+  import { estaAbierto } from "../lib/abierto.ts";
+
+  const abierto = estaAbierto(horario);
+  const estado = document.getElementById("estado")!;
+  if (abierto !== null) {
+    estado.textContent = abierto ? "Abierto ahora" : "Cerrado ahora";
+    estado.hidden = false;
+  }
+</script>
