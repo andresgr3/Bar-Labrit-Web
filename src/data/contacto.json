@@ -1,6 +1,10 @@
 {
   "nombre": "Bar Cafetería Labrit",
   "localidad": "Sangüesa (Navarra)",
+  "municipio": "Sangüesa",
+  "provincia": "Navarra",
+  "codigoPostal": "31400",
+  "coordenadas": [42.5723836, -1.2827733],
   "direccion": "Calle Sotico Batán, 1 Bajo",
   "telefono": "948871129",
   "facebook": "https://www.facebook.com/Barcafeteriapanaderia/"

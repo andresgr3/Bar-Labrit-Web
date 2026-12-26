@@ -78,6 +78,21 @@ main > section {
   margin-top: 3.5rem;
 }
 
+.saltar {
+  position: absolute;
+  top: -4rem;
+  left: 1rem;
+  z-index: 1;
+  padding: 0.75rem 1rem;
+  background: var(--laton);
+  color: var(--espresso);
+  font-weight: 600;
+}
+
+.saltar:focus {
+  top: 1rem;
+}
+
 .cabecera {
   background: var(--espresso);
   color: var(--loza);
