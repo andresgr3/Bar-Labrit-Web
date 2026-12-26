@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+
+const fotos = [
+  { archivo: "cafetera-y-tazas", alt: "Cafetera de la barra con tazas blancas y el letrero «Coffee»", vertical: true },
+  { archivo: "grifos-y-barra", alt: "Grifos de cerveza en la barra", vertical: true },
+  { archivo: "plantas-y-cartel-mas-cafecito", alt: "Estante de madera con plantas y el cartel «Más cafecito»", vertical: false },
+  { archivo: "botellas-y-bolleria", alt: "Botellas en las estanterías y bollería sobre la barra", vertical: true },
+  { archivo: "estante-de-licores", alt: "Estante con botellas de licor", vertical: false },
+  { archivo: "fachada", alt: "Fachada del bar vista desde la calle", vertical: true },
+];
+---
+
+<Base title="El bar" description="Conoce el Bar Cafetería Labrit de Sangüesa: trato cercano y raciones generosas.">
+  <h1>El bar</h1>
+
+  <section aria-labelledby="historia">
+    <h2 id="historia">Nuestra historia</h2>
+    <p>PENDIENTE</p>
+  </section>
+
+  <section aria-labelledby="trato">
+    <h2 id="trato">El trato</h2>
+    <p>Lo que más valoran nuestros clientes es la atención: un trato cercano con cada persona que entra por la puerta.</p>
+  </section>
+
+  <section aria-labelledby="raciones">
+    <h2 id="raciones">Raciones generosas</h2>
+    <p>Aquí un pincho es un bocadillo pequeño, no un trozo de pan. Y nuestras especialidades son el gambón y el pincho Labrit.</p>
+  </section>
+
+  <section aria-labelledby="galeria">
+    <h2 id="galeria">Galería</h2>
+    <ul>
+      {fotos.map(({ archivo, alt, vertical }) => (
+        <li>
+          <img
+            src={`/img/bar/${archivo}.webp`}
+            alt={alt}
+            width={vertical ? 900 : 1600}
+            height={vertical ? 1600 : 900}
+            loading="lazy"
+          />
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
