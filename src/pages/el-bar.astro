@@ -1,13 +1,16 @@
 ---
+import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 
+const imagenes = import.meta.glob<{ default: ImageMetadata }>("../assets/bar/*.webp", { eager: true });
+
 const fotos = [
-  { archivo: "cafetera-y-tazas", alt: "Cafetera de la barra con tazas blancas y el letrero «Coffee»", vertical: true },
-  { archivo: "grifos-y-barra", alt: "Grifos de cerveza en la barra", vertical: true },
-  { archivo: "plantas-y-cartel-mas-cafecito", alt: "Estante de madera con plantas y el cartel «Más cafecito»", vertical: false },
-  { archivo: "botellas-y-bolleria", alt: "Botellas en las estanterías y bollería sobre la barra", vertical: true },
-  { archivo: "estante-de-licores", alt: "Estante con botellas de licor", vertical: false },
-  { archivo: "fachada", alt: "Fachada del bar vista desde la calle", vertical: true },
+  { archivo: "cafetera-y-tazas", alt: "Cafetera de la barra con tazas blancas y el letrero «Coffee»" },
+  { archivo: "grifos-y-barra", alt: "Grifos de cerveza en la barra" },
+  { archivo: "plantas-y-cartel-mas-cafecito", alt: "Estante de madera con plantas y el cartel «Más cafecito»" },
+  { archivo: "botellas-y-bolleria", alt: "Botellas en las estanterías y bollería sobre la barra" },
+  { archivo: "estante-de-licores", alt: "Estante con botellas de licor" },
+  { archivo: "fachada", alt: "Fachada del bar vista desde la calle" },
 ];
 ---
 
@@ -33,14 +36,13 @@ const fotos = [
   <section aria-labelledby="galeria">
     <h2 id="galeria">Galería</h2>
     <ul class="galeria">
-      {fotos.map(({ archivo, alt, vertical }) => (
+      {fotos.map(({ archivo, alt }) => (
         <li>
-          <img
-            src={`/img/bar/${archivo}.webp`}
+          <Image
+            src={imagenes[`../assets/bar/${archivo}.webp`].default}
             alt={alt}
-            width={vertical ? 900 : 1600}
-            height={vertical ? 1600 : 900}
-            loading="lazy"
+            widths={[400, 800]}
+            sizes="(min-width: 44rem) 20.5rem, 50vw"
           />
         </li>
       ))}

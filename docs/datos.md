@@ -10,6 +10,8 @@ Un valor `null` significa **pendiente**: la web muestra «PENDIENTE» en su luga
 | --- | --- |
 | `nombre` | `"Bar Cafetería Labrit"` |
 | `localidad` | `"Sangüesa (Navarra)"` |
+| `municipio`, `provincia`, `codigoPostal` | `"Sangüesa"`, `"Navarra"`, `"31400"` (para buscadores) |
+| `coordenadas` | `[42.5723836, -1.2827733]` (latitud y longitud, para buscadores) |
 | `direccion` | `"Calle Ejemplo 1"` |
 | `telefono` | `"948871129"` (sin espacios ni prefijo) |
 | `facebook` | URL completa de la página |
