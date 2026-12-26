@@ -1,4 +1,7 @@
 ---
+import "@fontsource-variable/bodoni-moda";
+import "@fontsource-variable/figtree";
+import "../styles/global.css";
 import contacto from "../data/contacto.json";
 
 interface Props {
@@ -26,7 +29,9 @@ const telefonoVisible = contacto.telefono.replace(/(\d{3})(?=\d)/g, "$1 ");
     <title>{title} | {contacto.nombre}</title>
   </head>
   <body>
-    <header>
+    <header class="cabecera">
+      <div class="cabecera-interior">
+      <a class="marca" href="/">Labrit</a>
       <nav aria-label="Principal">
         <ul>
           {paginas.map(({ href, texto }) => (
@@ -36,11 +41,13 @@ const telefonoVisible = contacto.telefono.replace(/(\d{3})(?=\d)/g, "$1 ");
           ))}
         </ul>
       </nav>
+      </div>
     </header>
     <main>
       <slot />
     </main>
-    <footer>
+    <footer class="pie">
+      <div class="pie-interior">
       <p>{contacto.nombre}</p>
       <address>
         <p>{contacto.direccion ?? "Dirección: PENDIENTE"}, {contacto.localidad}</p>
@@ -51,6 +58,7 @@ const telefonoVisible = contacto.telefono.replace(/(\d{3})(?=\d)/g, "$1 ");
         <li><a href="/aviso-legal">Aviso legal</a></li>
         <li><a href="/privacidad">Política de privacidad</a></li>
       </ul>
+      </div>
     </footer>
   </body>
 </html>

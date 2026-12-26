@@ -1,9 +1,9 @@
 {
-  "lunes": null,
-  "martes": null,
-  "miercoles": null,
-  "jueves": null,
-  "viernes": null,
-  "sabado": null,
-  "domingo": null
+  "lunes": [["06:00", "00:00"]],
+  "martes": [["06:00", "00:00"]],
+  "miercoles": [["06:00", "00:00"]],
+  "jueves": [["06:00", "00:00"]],
+  "viernes": [["06:00", "00:00"]],
+  "sabado": [["06:00", "00:00"]],
+  "domingo": [["06:00", "00:00"]]
 }

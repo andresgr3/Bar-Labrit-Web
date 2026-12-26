@@ -11,22 +11,25 @@ const textoAlergenos = (claves: string[] | null) =>
 ---
 
 <Base title="Carta" description="Carta del Bar Cafetería Labrit en Sangüesa: cafés, bocadillos, pinchos, fritos y hamburguesas con precios y alérgenos.">
-  <h1>Carta</h1>
-  {!carta.confirmada && <p>Precios pendientes de confirmar.</p>}
+  <h1 class="solo-lectores">Carta</h1>
 
   {carta.categorias.map((categoria) => (
     <section>
       <h2>{categoria.nombre}</h2>
-      {categoria.nota && <p>{categoria.nota}</p>}
-      <ul>
+      {categoria.nota && <p class="categoria-nota">{categoria.nota}</p>}
+      <ul class="platos">
         {categoria.platos.map((plato) => (
           <li>
-            <h3>{plato.nombre}</h3>
-            {plato.formato && <p>{plato.formato}</p>}
-            {plato.descripcion && <p>{plato.descripcion}</p>}
-            <p>{textoPrecio(plato.precio)}</p>
-            <p>{textoAlergenos(plato.alergenos)}</p>
-            {plato.trazas?.length > 0 && <p>Puede contener: {nombres(plato.trazas)}</p>}
+            <div class="linea">
+              <h3>{plato.nombre}</h3>
+              <p class="precio">{textoPrecio(plato.precio)}</p>
+            </div>
+            <div class="plato-detalle">
+              {plato.formato && <p>{plato.formato}</p>}
+              {plato.descripcion && <p>{plato.descripcion}</p>}
+              <p>{textoAlergenos(plato.alergenos)}</p>
+              {plato.trazas?.length > 0 && <p>Puede contener: {nombres(plato.trazas)}</p>}
+            </div>
           </li>
         ))}
       </ul>

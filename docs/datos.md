@@ -31,7 +31,6 @@ Cada día tiene uno de estos valores:
 
 ## carta.json
 
-- `confirmada`: `false` mientras la carta no esté revisada por el bar.
 - `categorias`: lista de categorías, en el orden en que se muestran.
 
 Cada categoría tiene `nombre`, `nota` (por ejemplo `"Viernes y sábados"`, o `null`) y `platos`.

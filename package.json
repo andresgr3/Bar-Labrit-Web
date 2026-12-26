@@ -13,6 +13,8 @@
     "test": "node --test 'src/**/*.test.ts'"
   },
   "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^6.0.0",
+    "@fontsource-variable/figtree": "^6.0.0",
     "astro": "^7.5.2"
   }
 }
